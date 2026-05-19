@@ -1,0 +1,179 @@
+.container {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: #f5f7fb;
+}
+
+.container__title {
+    font-size: 32px;
+    font-weight: 700;
+
+    color: #111827;
+
+    margin-bottom: 24px;
+
+    text-align: center;
+}
+
+.filter {
+    width: 100%;
+    max-width: 260px;
+
+    margin-bottom: 24px;
+}
+
+.filter select {
+    width: 100%;
+
+    padding: 12px 16px;
+
+    border-radius: 14px;
+
+    border: 1px solid #dcdcdc;
+
+    background: white;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.applications {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+}
+
+.application {
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    border: 1px solid #ececec;
+
+    box-shadow:
+        0 4px 14px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+
+    transition: 0.3s;
+}
+
+.application:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.application div {
+    font-size: 16px;
+
+    color: #1f2937;
+
+    line-height: 1.4;
+}
+
+.application select {
+    width: 100%;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    border: 1px solid #dcdcdc;
+
+    font-size: 15px;
+
+    background: #fff;
+
+    cursor: pointer;
+
+    outline: none;
+}
+
+.course {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.status {
+    width: fit-content;
+
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+.status::before {
+    content: '';
+
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+}
+
+.new {
+    background: #dbe4ff;
+    color: #1d4ed8;
+}
+
+.new::before {
+    background: #1d4ed8;
+}
+
+.progress {
+    background: #ffe7b3;
+    color: #b45309;
+}
+
+.progress::before {
+    background: #ea580c;
+}
+
+.done {
+    background: #bbf7d0;
+    color: #166534;
+}
+
+.done::before {
+    background: #16a34a;
+}
+
+@media (min-width: 900px) {
+
+    .container {
+        max-width: 1400px;
+
+        margin: 0 auto;
+    }
+
+    .applications {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
